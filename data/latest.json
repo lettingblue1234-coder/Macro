@@ -1,91 +1,45 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "changes": [
-    "科创50 MA20：压制 → 跌破",
-    "科创50ETF MA20：压制 → 跌破",
-    "科创50ETF 量能：放量 → 平量",
-    "创业板ETF 量能：放量 → 平量",
-    "上证指数 MA20：贴线争夺 → 压制",
-    "上证指数 MA40：贴线争夺 → 压制"
+    "创业板指 MA20：压制 → 跌破",
+    "科创50 MA40：压制 → 跌破",
+    "科创50ETF MA40：压制 → 跌破",
+    "创业板ETF MA20：压制 → 跌破",
+    "上证指数 MA20：压制 → 跌破",
+    "上证指数 MA40：压制 → 跌破"
   ],
   "reports": [
     {
       "name": "创业板指",
       "code": "399006",
       "market": "sz",
-      "date": "2026-12-23",
-      "close": 2227.33,
-      "chg_pct": -2.517025262162787,
-      "volume": 142916358.0,
-      "amount": 0.0,
-      "vol_ratio": 0.9619878257271,
+      "date": "2026-12-24",
+      "close": 2238.04,
+      "chg_pct": 0.4808447782771317,
+      "volume": 142025907.0,
+      "amount": 300121662855.29,
+      "vol_ratio": 0.8926409281404198,
       "vol_state": "平量",
-      "vol_ma5": 149556566.4,
-      "vol_ma10": 150609189.2,
-      "vol_ma20": 170361171.65,
-      "pv_pattern": "平量下跌",
+      "vol_ma5": 157795118.0,
+      "vol_ma10": 156743507.8,
+      "vol_ma20": 178492560.3,
+      "pv_pattern": "平量上涨",
       "mas": {
         "20": {
           "window": 20,
-          "value": 2356.939,
-          "gap_pct": -5.499039219937382,
-          "slope_pct": 0.7138390250374796,
-          "streak": -2,
-          "status": "压制"
-        },
-        "40": {
-          "window": 40,
-          "value": 2378.2432500000004,
-          "gap_pct": -6.345576719286409,
-          "slope_pct": -1.5521033323977762,
-          "streak": -119,
-          "status": "跌破"
-        }
-      },
-      "anchor": null,
-      "anchor_gap_pct": null,
-      "levels": [],
-      "signals": [
-        {
-          "level": "WATCH",
-          "code": "MA40_STILL_LOST",
-          "text": "创业板指 持续失守 MA40(2378.24)，已 119 日，偏离 -6.35%"
-        }
-      ],
-      "source": "tencent",
-      "worst_level": "WATCH"
-    },
-    {
-      "name": "科创50",
-      "code": "000688",
-      "market": "sh",
-      "date": "2026-12-23",
-      "close": 1246.21,
-      "chg_pct": -2.6664583902838968,
-      "volume": 9946378.0,
-      "amount": 0.0,
-      "vol_ratio": 0.9354745361770729,
-      "vol_state": "平量",
-      "vol_ma5": 10381226.2,
-      "vol_ma10": 11806928.2,
-      "vol_ma20": 11468218.2,
-      "pv_pattern": "平量下跌",
-      "mas": {
-        "20": {
-          "window": 20,
-          "value": 1341.1924999999997,
-          "gap_pct": -7.081943867118228,
-          "slope_pct": 1.4161822174365388,
+          "value": 2359.3500000000004,
+          "gap_pct": -5.141670375315251,
+          "slope_pct": 0.6595872673205868,
           "streak": -3,
           "status": "跌破"
         },
         "40": {
           "window": 40,
-          "value": 1290.6765000000005,
-          "gap_pct": -3.4452087722989013,
-          "slope_pct": 0.07457075295137464,
-          "streak": -2,
-          "status": "压制"
+          "value": 2371.2545000000005,
+          "gap_pct": -5.617891289188928,
+          "slope_pct": -1.6271777715388065,
+          "streak": -120,
+          "status": "跌破"
         }
       },
       "anchor": null,
@@ -95,42 +49,47 @@
         {
           "level": "ALERT",
           "code": "MA20_LOST",
-          "text": "科创50 今日确认失守 MA20(1341.19)，已 3 日，偏离 -7.08%"
+          "text": "创业板指 今日确认失守 MA20(2359.35)，已 3 日，偏离 -5.14%"
+        },
+        {
+          "level": "WATCH",
+          "code": "MA40_STILL_LOST",
+          "text": "创业板指 持续失守 MA40(2371.25)，已 120 日，偏离 -5.62%"
         }
       ],
-      "source": "tencent",
+      "source": "eastmoney",
       "worst_level": "ALERT"
     },
     {
-      "name": "创业板50",
-      "code": "399673",
-      "market": "sz",
-      "date": "2026-12-23",
-      "close": 2172.79,
-      "chg_pct": -2.696808343894575,
-      "volume": 17502505.0,
-      "amount": 0.0,
-      "vol_ratio": 1.017519065927008,
+      "name": "科创50",
+      "code": "000688",
+      "market": "sh",
+      "date": "2026-12-24",
+      "close": 1263.06,
+      "chg_pct": 1.3520995658837522,
+      "volume": 9299192.0,
+      "amount": 73070259098.4,
+      "vol_ratio": 0.8957700969852675,
       "vol_state": "平量",
-      "vol_ma5": 17160018.8,
-      "vol_ma10": 17311896.8,
-      "vol_ma20": 20001430.95,
-      "pv_pattern": "平量下跌",
+      "vol_ma5": 10279957.4,
+      "vol_ma10": 11443846.0,
+      "vol_ma20": 11493586.05,
+      "pv_pattern": "平量上涨",
       "mas": {
         "20": {
           "window": 20,
-          "value": 2329.3045,
-          "gap_pct": -6.719366231422306,
-          "slope_pct": 0.46375927734206707,
+          "value": 1345.846,
+          "gap_pct": -6.1512238398747,
+          "slope_pct": 1.5019635260054989,
           "streak": -4,
           "status": "跌破"
         },
         "40": {
           "window": 40,
-          "value": 2362.8102499999995,
-          "gap_pct": -8.042129070669116,
-          "slope_pct": -1.9906659663462507,
-          "streak": -119,
+          "value": 1291.5507500000006,
+          "gap_pct": -2.2059334486082416,
+          "slope_pct": 0.07591600927031279,
+          "streak": -3,
           "status": "跌破"
         }
       },
@@ -141,48 +100,150 @@
         {
           "level": "WATCH",
           "code": "MA20_STILL_LOST",
-          "text": "创业板50 持续失守 MA20(2329.30)，已 4 日，偏离 -6.72%"
+          "text": "科创50 持续失守 MA20(1345.85)，已 4 日，偏离 -6.15%"
+        },
+        {
+          "level": "ALERT",
+          "code": "MA40_LOST",
+          "text": "科创50 今日确认失守 MA40(1291.55)，已 3 日，偏离 -2.21%"
+        }
+      ],
+      "source": "eastmoney",
+      "worst_level": "ALERT"
+    },
+    {
+      "name": "创业板50",
+      "code": "399673",
+      "market": "sz",
+      "date": "2026-12-24",
+      "close": 2178.45,
+      "chg_pct": 0.26049457149562794,
+      "volume": 15434446.0,
+      "amount": 85319770882.72,
+      "vol_ratio": 0.8994422546903037,
+      "vol_state": "平量",
+      "vol_ma5": 16960857.0,
+      "vol_ma10": 17007812.7,
+      "vol_ma20": 19973729.95,
+      "pv_pattern": "平量上涨",
+      "mas": {
+        "20": {
+          "window": 20,
+          "value": 2329.0575,
+          "gap_pct": -6.466456925172524,
+          "slope_pct": 0.3164477224873534,
+          "streak": -5,
+          "status": "跌破"
+        },
+        "40": {
+          "window": 40,
+          "value": 2353.4784999999993,
+          "gap_pct": -7.437012915138146,
+          "slope_pct": -2.0953390445254185,
+          "streak": -120,
+          "status": "跌破"
+        }
+      },
+      "anchor": null,
+      "anchor_gap_pct": null,
+      "levels": [],
+      "signals": [
+        {
+          "level": "WATCH",
+          "code": "MA20_STILL_LOST",
+          "text": "创业板50 持续失守 MA20(2329.06)，已 5 日，偏离 -6.47%"
         },
         {
           "level": "WATCH",
           "code": "MA40_STILL_LOST",
-          "text": "创业板50 持续失守 MA40(2362.81)，已 119 日，偏离 -8.04%"
+          "text": "创业板50 持续失守 MA40(2353.48)，已 120 日，偏离 -7.44%"
         }
       ],
-      "source": "tencent",
+      "source": "eastmoney",
       "worst_level": "WATCH"
     },
     {
       "name": "科创50ETF",
       "code": "588000",
       "market": "sh",
-      "date": "2026-12-23",
-      "close": 1.32,
-      "chg_pct": -2.439024390243896,
-      "volume": 59897944.0,
-      "amount": 0.0,
-      "vol_ratio": 1.1036955985751027,
+      "date": "2026-12-24",
+      "close": 1.336,
+      "chg_pct": 1.4426727410782179,
+      "volume": 60575021.0,
+      "amount": 8018375180.0,
+      "vol_ratio": 1.1120135862881544,
       "vol_state": "平量",
-      "vol_ma5": 54473274.2,
-      "vol_ma10": 61029748.3,
-      "vol_ma20": 72902189.7,
-      "pv_pattern": "平量下跌",
+      "vol_ma5": 56816941.6,
+      "vol_ma10": 57566720.4,
+      "vol_ma20": 72895614.55,
+      "pv_pattern": "平量上涨",
       "mas": {
         "20": {
           "window": 20,
-          "value": 1.4190000000000003,
-          "gap_pct": -6.976744186046524,
-          "slope_pct": 1.4223429347437648,
+          "value": 1.424,
+          "gap_pct": -6.179775280898866,
+          "slope_pct": 1.518500035645547,
+          "streak": -4,
+          "status": "跌破"
+        },
+        "40": {
+          "window": 40,
+          "value": 1.365675,
+          "gap_pct": -2.1729181540263895,
+          "slope_pct": 0.10995656715597757,
+          "streak": -3,
+          "status": "跌破"
+        }
+      },
+      "anchor": null,
+      "anchor_gap_pct": null,
+      "levels": [],
+      "signals": [
+        {
+          "level": "WATCH",
+          "code": "MA20_STILL_LOST",
+          "text": "科创50ETF 持续失守 MA20(1.42)，已 4 日，偏离 -6.18%"
+        },
+        {
+          "level": "ALERT",
+          "code": "MA40_LOST",
+          "text": "科创50ETF 今日确认失守 MA40(1.37)，已 3 日，偏离 -2.17%"
+        }
+      ],
+      "source": "eastmoney",
+      "worst_level": "ALERT"
+    },
+    {
+      "name": "创业板ETF",
+      "code": "159915",
+      "market": "sz",
+      "date": "2026-12-24",
+      "close": 2.255,
+      "chg_pct": 0.534997770842622,
+      "volume": 33026696.0,
+      "amount": 7444979392.035,
+      "vol_ratio": 0.9585963987802137,
+      "vol_state": "平量",
+      "vol_ma5": 34920058.8,
+      "vol_ma10": 36989506.9,
+      "vol_ma20": 49083494.8,
+      "pv_pattern": "平量上涨",
+      "mas": {
+        "20": {
+          "window": 20,
+          "value": 2.3762000000000003,
+          "gap_pct": -5.1005807591953705,
+          "slope_pct": 0.6310083428619789,
           "streak": -3,
           "status": "跌破"
         },
         "40": {
           "window": 40,
-          "value": 1.364675,
-          "gap_pct": -3.273673218898274,
-          "slope_pct": 0.10820129107980438,
-          "streak": -2,
-          "status": "压制"
+          "value": 2.3877499999999996,
+          "gap_pct": -5.5596272641608095,
+          "slope_pct": -1.6162094788780315,
+          "streak": -120,
+          "status": "跌破"
         }
       },
       "anchor": null,
@@ -192,89 +253,48 @@
         {
           "level": "ALERT",
           "code": "MA20_LOST",
-          "text": "科创50ETF 今日确认失守 MA20(1.42)，已 3 日，偏离 -6.98%"
-        }
-      ],
-      "source": "tencent",
-      "worst_level": "ALERT"
-    },
-    {
-      "name": "创业板ETF",
-      "code": "159915",
-      "market": "sz",
-      "date": "2026-12-23",
-      "close": 2.24,
-      "chg_pct": -2.608695652173896,
-      "volume": 37660102.0,
-      "amount": 0.0,
-      "vol_ratio": 1.0894908483421624,
-      "vol_state": "平量",
-      "vol_ma5": 34412824.4,
-      "vol_ma10": 38507440.2,
-      "vol_ma20": 50325570.35,
-      "pv_pattern": "平量下跌",
-      "mas": {
-        "20": {
-          "window": 20,
-          "value": 2.37415,
-          "gap_pct": -5.650443316555398,
-          "slope_pct": 0.704120803376384,
-          "streak": -2,
-          "status": "压制"
+          "text": "创业板ETF 今日确认失守 MA20(2.38)，已 3 日，偏离 -5.10%"
         },
-        "40": {
-          "window": 40,
-          "value": 2.3946749999999994,
-          "gap_pct": -6.459122845480045,
-          "slope_pct": -1.542841871556618,
-          "streak": -119,
-          "status": "跌破"
-        }
-      },
-      "anchor": null,
-      "anchor_gap_pct": null,
-      "levels": [],
-      "signals": [
         {
           "level": "WATCH",
           "code": "MA40_STILL_LOST",
-          "text": "创业板ETF 持续失守 MA40(2.39)，已 119 日，偏离 -6.46%"
+          "text": "创业板ETF 持续失守 MA40(2.39)，已 120 日，偏离 -5.56%"
         }
       ],
-      "source": "tencent",
-      "worst_level": "WATCH"
+      "source": "eastmoney",
+      "worst_level": "ALERT"
     },
     {
       "name": "上证指数",
       "code": "000001",
       "market": "sh",
-      "date": "2026-12-23",
-      "close": 3578.63,
-      "chg_pct": -0.6780347815467918,
-      "volume": 395535632.0,
-      "amount": 0.0,
-      "vol_ratio": 0.9644406070324,
+      "date": "2026-12-24",
+      "close": 3583.72,
+      "chg_pct": 0.14223320097354827,
+      "volume": 380765575.0,
+      "amount": 540369178834.8,
+      "vol_ratio": 0.9364328529852689,
       "vol_state": "平量",
-      "vol_ma5": 406612790.0,
-      "vol_ma10": 443834072.0,
-      "vol_ma20": 476598499.5,
-      "pv_pattern": "平量下跌",
+      "vol_ma5": 404692501.8,
+      "vol_ma10": 434569632.9,
+      "vol_ma20": 472933630.3,
+      "pv_pattern": "平量上涨",
       "mas": {
         "20": {
           "window": 20,
-          "value": 3622.1330000000003,
-          "gap_pct": -1.2010326512030385,
-          "slope_pct": 0.5085317427559052,
-          "streak": -2,
-          "status": "压制"
+          "value": 3627.4749999999995,
+          "gap_pct": -1.206210931846523,
+          "slope_pct": 0.6031376469797249,
+          "streak": -3,
+          "status": "跌破"
         },
         "40": {
           "window": 40,
-          "value": 3617.750250000001,
-          "gap_pct": -1.0813419196087635,
-          "slope_pct": -0.23032308523034825,
-          "streak": -2,
-          "status": "压制"
+          "value": 3616.0575000000013,
+          "gap_pct": -0.8942750495533173,
+          "slope_pct": -0.24812745802491107,
+          "streak": -3,
+          "status": "跌破"
         }
       },
       "anchor": null,
@@ -283,28 +303,28 @@
         {
           "price": 3800,
           "note": "加仓计划位",
-          "gap_pct": -5.825526315789471
+          "gap_pct": -5.691578947368426
         }
       ],
       "signals": [
         {
-          "level": "WATCH",
-          "code": "MA20_NEAR_RESIST",
-          "text": "上证指数 逼近 MA20 压力位(3622.13)，距离 -1.20%，需放量突破"
+          "level": "ALERT",
+          "code": "MA20_LOST",
+          "text": "上证指数 今日确认失守 MA20(3627.47)，已 3 日，偏离 -1.21%"
         },
         {
-          "level": "WATCH",
-          "code": "MA40_NEAR_RESIST",
-          "text": "上证指数 逼近 MA40 压力位(3617.75)，距离 -1.08%，需放量突破"
+          "level": "ALERT",
+          "code": "MA40_LOST",
+          "text": "上证指数 今日确认失守 MA40(3616.06)，已 3 日，偏离 -0.89%"
         },
         {
           "level": "WATCH",
           "code": "LEVEL_REACHED",
-          "text": "上证指数 触及 加仓计划位 3800（现价 3578.63，-5.83%）"
+          "text": "上证指数 触及 加仓计划位 3800（现价 3583.72，-5.69%）"
         }
       ],
-      "source": "tencent",
-      "worst_level": "WATCH"
+      "source": "eastmoney",
+      "worst_level": "ALERT"
     }
   ]
 }
